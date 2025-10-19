@@ -1,0 +1,66 @@
+/* Bridge Fumadocs UI CSS variables to our app theme tokens.
+ * Keep this file independent from color palettes so you can swap
+ * :root/.dark tokens in globals.css without touching Fumadocs mapping.
+ */
+
+:root {
+  --color-fd-background: var(--background);
+  --color-fd-foreground: var(--foreground);
+  --color-fd-card: var(--card);
+  --color-fd-card-foreground: var(--card-foreground);
+  --color-fd-popover: var(--popover);
+  --color-fd-popover-foreground: var(--popover-foreground);
+  --color-fd-primary: var(--primary);
+  --color-fd-primary-foreground: var(--primary-foreground);
+  --color-fd-secondary: var(--secondary);
+  --color-fd-secondary-foreground: var(--secondary-foreground);
+  --color-fd-muted: var(--muted);
+  --color-fd-muted-foreground: var(--muted-foreground);
+  --color-fd-accent: var(--accent);
+  --color-fd-accent-foreground: var(--accent-foreground);
+  --color-fd-destructive: var(--destructive);
+  --color-fd-destructive-foreground: var(--destructive-foreground);
+  --color-fd-border: var(--border);
+  --color-fd-input: var(--input);
+  --color-fd-ring: var(--ring);
+}
+
+/* Remove per-line hairlines in code blocks rendered by Shiki */
+.shiki code .line {
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Unify sidebar item styles with admin navigation (keep active color) */
+#nd-sidebar a {
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+}
+#nd-sidebar a:not([data-active='true']) {
+  color: var(--color-fd-muted-foreground);
+  background: transparent;
+}
+#nd-sidebar a:not([data-active='true']):hover {
+  color: var(--color-fd-foreground);
+  /* approximate to shadcn "bg-muted" hover */
+  background-color: color-mix(in oklab, var(--color-fd-muted) 70%, transparent);
+}
+
+/* Active state — fully sync with admin: muted background + foreground text */
+#nd-sidebar a[data-active='true'] {
+  color: var(--color-fd-foreground) !important;
+  background-color: var(--color-fd-muted) !important;
+  box-shadow: var(--shadow-xs);
+}
+/* Remove primary left indicator from Fumadocs for a cleaner admin-like look */
+#nd-sidebar [data-active='true']::before {
+  display: none !important;
+}
+
+/* Stronger visual for group/separator labels */
+#nd-sidebar p {
+  font-weight: 700;
+  color: var(--color-fd-foreground);
+}

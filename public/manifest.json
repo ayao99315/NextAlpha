@@ -1,0 +1,27 @@
+{
+  "name": "NextAlpha",
+  "short_name": "NextAlpha",
+  "description": "NextAlpha is an AI-ready Next.js starter kit for rapid MVP development",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["developer", "productivity", "utilities"],
+  "scope": "/",
+  "prefer_related_applications": false
+}

@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Block access to admin routes (when implemented)
+Disallow: /admin/
+Disallow: /api/admin/
+
+# Block access to internal APIs
+Disallow: /api/internal/
+
+# Allow all other content
+Allow: /
+
+# Sitemap location
+Sitemap: https://nextalpha.vercel.app/sitemap.xml

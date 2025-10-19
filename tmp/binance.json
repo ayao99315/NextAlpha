@@ -1,0 +1,6 @@
+{
+  "code": "000000",
+  "message": "success",
+  "data": [{"symbol": "PFVS","name":"Token1"},{"symbol":"PFVS","name":"Token2"}],
+  "success": true
+}

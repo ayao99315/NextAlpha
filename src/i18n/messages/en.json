@@ -1,0 +1,88 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "language": "Language"
+  },
+  "header": {
+    "nav": {
+      "docs": "Docs",
+      "blocks": "Blocks"
+    },
+    "console": "Console",
+    "settings": "Settings"
+  },
+  "nav": {
+    "group": {
+      "general": "General",
+      "other": "Other",
+      "settings": "Settings",
+      "ai": "AI",
+      "auth": "Auth",
+      "errors": "Errors"
+    },
+    "admin": {
+      "dashboard": "Dashboard",
+      "users": "Users",
+      "orders": "Orders"
+    },
+    "other": {
+      "credits": "Credits",
+      "models": "AI Models"
+    },
+    "settings": {
+      "profile": "Profile",
+      "password": "Password"
+    },
+    "blocks": {
+      "dashboard": "Dashboard",
+      "hero": "Hero Section",
+      "cta": "CTA",
+      "pricing": "Pricing",
+      "aiChat": "AI Chat",
+      "aiImage": "AI Image"
+    },
+    "auth": {
+      "signIn": "Sign In",
+      "signUp": "Sign Up"
+    },
+    "errors": {
+      "forbidden": "Forbidden",
+      "unauthorized": "Unauthorized",
+      "notFound": "Not Found"
+    }
+  },
+  "actions": {
+    "submit": "Submit",
+    "cancel": "Cancel"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "signUp": "Sign up",
+    "signingUp": "Creating account…",
+    "createAccount": "Create account",
+    "signOut": "Sign out",
+    "signingOut": "Signing out…"
+  },
+  "errors": {
+    "validation": "Validation failed",
+    "database": "Database error",
+    "network": "Network error, please check your connection",
+    "server": "Server error, please try again later",
+    "rateLimited": "Too many requests, please try again later",
+    "common": {
+      "notFound": "Resource not found or has been removed"
+    },
+    "auth": {
+      "unauthorized": "Please sign in to continue",
+      "forbidden": "You do not have permission to perform this action",
+      "emailNotVerified": "Please verify your email before signing in",
+      "invalidCredentials": "Incorrect email or password"
+    },
+    "users": {
+      "duplicateEmail": "This email is already registered",
+      "duplicateUsername": "This username is already taken"
+    },
+    "unknown": "Unknown error"
+  }
+}
